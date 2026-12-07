@@ -66,18 +66,19 @@ const MarketTooltip = ({ active, payload, label }) => {
    MARKET DATA
 ===================== */
 const MARKET_DATA = [
-  { label: 'Ardhana',   value: 69.81,  hargaAwal: '~$2200',     hargaAkhir: '~$30711.68' }, // belum diupdate, lihat catatan
-  { label: 'GOLD',      value: 7.61,   hargaAwal: '~$3287.65',  hargaAkhir: '~$3537.89'   },
-  { label: 'Crude Oil', value: 24.31,  hargaAwal: '~$67.26',    hargaAkhir: '~$83.61'     },
-  { label: 'S&P 500',   value: 9.95,   hargaAwal: '6285.21',    hargaAkhir: '6910.39'     },
-  { label: 'BTC',       value: -48.37, hargaAwal: '~$113,184',  hargaAkhir: '~$58,438'    },
-  { label: 'JPM',       value: 7.40,   hargaAwal: '~$289.28',   hargaAkhir: '~$310.68'    },
-  { label: 'BRK.B',     value: 32.04,  hargaAwal: '~$431.69',   hargaAkhir: '~$570.00'    },
-  { label: 'NVDA',      value: -27.61, hargaAwal: '173.41',     hargaAkhir: '125.53'      },
-  { label: 'IHSG',      value: -31.73, hargaAwal: '~7537.77',   hargaAkhir: '~5146'       },
-  { label: 'BBCA',      value: -32.93, hargaAwal: '8275',       hargaAkhir: '5550'        },
-  { label: 'Antam',     value: 31.25,  hargaAwal: 'Rp1.901.000', hargaAkhir: 'Rp2.495.000' },
-  { label: 'Anthropic', value: -22.69,  hargaAwal: '115',         hargaAkhir: '88.91'       },
+  { label: 'Ardhana',     value: 69.81,  hargaAwal: '~$2200',      hargaAkhir: '~$30711.68' }, // belum diupdate (tidak ada data baru)
+  { label: 'GOLD',        value: 14.82,  hargaAwal: '~$3287.65',   hargaAkhir: '~$3775'      },
+  { label: 'Crude Oil',   value: 25.53,  hargaAwal: '~$67.26',     hargaAkhir: '~$84.43'     },
+  { label: 'S&P 500',     value: 16.10,  hargaAwal: '6285.21',     hargaAkhir: '7297'        },
+  { label: 'BTC',         value: -57.59, hargaAwal: '~$113,184',   hargaAkhir: '~$48,000'    },
+  { label: 'JPM',         value: 9.88,   hargaAwal: '~$289.28',    hargaAkhir: '~$317.85'    },
+  { label: 'BRK.B',       value: 34.81,  hargaAwal: '~$431.69',    hargaAkhir: '~$581.95'    },
+  { label: 'NVDA',        value: -19.95, hargaAwal: '173.41',      hargaAkhir: '138.81'      },
+  { label: 'Anthropic',   value: 9.57,   hargaAwal: '115',         hargaAkhir: '126'         },
+  { label: 'IHSG',        value: -28.83, hargaAwal: '~7537.77',    hargaAkhir: '~5364.91'    },
+  { label: 'BBCA',        value: -27.49, hargaAwal: '8275',        hargaAkhir: '6000'        },
+  { label: 'Antam',       value: 34.14,  hargaAwal: 'Rp1.901.000', hargaAkhir: 'Rp2.550.000' },
+  { label: 'Antam Saham', value: -2.78,  hargaAwal: '2880',        hargaAkhir: '2800'        },
 ];
 
 /* =====================
@@ -415,9 +416,9 @@ export const Performance = () => {
               <div className="mt-8 pt-6 border-t border-white/10 text-center">
                 <p className="text-sm text-white/50 mb-2">Periode Analisis</p>
                 <p className="text-2xl font-bold text-white">
-                  1 Agustus 2025 <span className="text-white/40 mx-3">–</span> 21 November 2026
-                </p>
-                <p className="text-xs text-white/35 mt-2">Performa aset selama 1 tahun 3 bulan 20 hari investasi</p>
+  1 Agustus 2025 <span className="text-white/40 mx-3">–</span> 7 Desember 2026
+</p>
+<p className="text-xs text-white/35 mt-2">Performa aset selama 1 tahun 4 bulan 6 hari investasi</p>
               </div>
             </div>
           </motion.div>
