@@ -25,7 +25,7 @@ export const Home = () => {
       setCounts({
         aum: Math.floor(31 * progress),
         clients: Math.floor(20 * progress),
-        return: (11,74 * progress).toFixed(1),
+        return: (11.74 * progress).toFixed(1),
         year: 2025,
       });
 
